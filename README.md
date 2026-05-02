@@ -1,16 +1,20 @@
-## Hi there 👋
+# Hi, I'm Siva Ranjani 
 
-<!--
-**sivaranjani-27/sivaranjani-27** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+MBA Business Analytics student passionate about Data Analytics and Machine Learning.
 
-Here are some ideas to get you started:
+## Skills
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+* Python
+* SQL
+* Excel
+* Data Analysis
+
+## 📚 Currently Learning
+
+* Data Visualization
+* Machine Learning
+* Business Analytics
+
+## Career Goal
+
+Aspiring Data Analyst seeking opportunities to learn and grow in analytics and data science.
